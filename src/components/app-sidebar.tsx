@@ -57,7 +57,6 @@ export function AppSidebar() {
       <div className="mt-auto flex flex-col gap-2 pt-4 border-t border-sidebar-border">
         <div className="flex items-center gap-2 px-2 py-2 rounded-xl bg-sidebar-accent/50">
           <Sparkles className="size-4 text-primary" />
-          <p className="text-xs text-muted-foreground">Powered by Lovable AI</p>
         </div>
         <Button variant="ghost" onClick={toggle} className="justify-start gap-3 rounded-xl">
           {theme === "dark" ? <Sun className="size-4" /> : <Moon className="size-4" />}
