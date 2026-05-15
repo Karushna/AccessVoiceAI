@@ -5,8 +5,15 @@ import { Mic, Sparkles, Volume2, MessageSquare, Shield, Zap, AudioLines, ArrowRi
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "AccessVoice AI — AI-powered assistive communication" },
-      { name: "description", content: "Live transcription, text-to-speech, and AI message simplification — designed for hearing, speech, and communication challenges." },
+      { title: "AccessVoice — Real-time transcription & natural text-to-speech" },
+      {
+        name: "description",
+        content:
+          "Live speech-to-text, AI-powered simplification, and natural text-to-speech — accessibility tools for people with hearing, speech, or communication challenges.",
+      },
+      { property: "og:title", content: "AccessVoice — Real-time transcription & natural text-to-speech" },
+      { property: "og:description", content: "Instant, private transcriptions and AI-powered message simplification with natural TTS." },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Landing,
